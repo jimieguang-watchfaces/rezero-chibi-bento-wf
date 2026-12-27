@@ -6,7 +6,8 @@
     "description": "专为小米手环 10 Pro（336×480）打造的《从零开始的异世界生活》全员 Q 版便当卡片风格免费同人表盘。保留完整手绘插画与圆润 Fredoka 字体，支持 11 档动态手绘电池内芯（≤20% 低电警示变红）、实时日期星期、步数及心率（无心率自动显示 --）。",
     "preview": [
       "media/preview-01.png",
-      "media/preview-02.png"
+      "media/preview-02.png",
+      "media/preview-03-ip.png"
     ],
     "icon": "media/icon.png",
     "cover": "media/cover.png",
