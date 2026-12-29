@@ -1,16 +1,16 @@
 {
   "item": {
     "id": "979826215704",
-    "restype": "watchface",
     "name": "Re:Zero Q版便当",
-    "description": "专为小米手环 10 Pro（336×480）打造的《从零开始的异世界生活》全员 Q 版便当卡片风格免费同人表盘。保留完整手绘插画与圆润 Fredoka 字体，支持 11 档动态手绘电池内芯（≤20% 低电警示变红）、实时日期星期、步数及心率（无心率自动显示 --）。",
+    "restype": "watchface",
+    "description": "小米手环 10 Pro 同人表盘。花瓣与星光点缀的 Q 版卡片。显示日期、星期、步数、心率和电量。进度条读取设备步数目标完成率，电量不高于 20% 时电池内芯变红。",
+    "icon": "media/icon.png",
+    "cover": "media/cover.webp",
     "preview": [
       "media/preview-01.png",
       "media/preview-02.png",
       "media/preview-03-ip.png"
     ],
-    "icon": "media/icon.png",
-    "cover": "media/cover.png",
     "author": [
       {
         "name": "HlameMastar",
@@ -22,12 +22,12 @@
   "downloads": {
     "xmb10p": {
       "version": "1",
-      "file_name": "downloads/ChibiBento.face",
       "versionCode": 1,
+      "file_name": "downloads/ChibiBento.face",
       "updatelogs": [
         {
           "version": "1",
-          "content": "首个正式版本发布，适配小米手环 10 Pro，支持动态手绘电池内芯与无心率 -- 占位。"
+          "content": "首版，适配小米手环 10 Pro。支持动态步数目标进度条与 ≤20% 低电量红显。"
         }
       ]
     }
@@ -36,7 +36,7 @@
     "i18n": {
       "en": {
         "name": "Re:Zero Chibi Bento",
-        "description": "Free fan-made Re:Zero Chibi Bento watchface for Xiaomi Smart Band 10 Pro (336x480) with hand-drawn card art, dynamic 11-level battery fill, steps, and heart rate."
+        "description": "Fan-made watchface for Xiaomi Smart Band 10 Pro. Step-goal progress, heart rate, weekday and battery. The battery fill turns red at 20% or lower."
       }
     }
   }
