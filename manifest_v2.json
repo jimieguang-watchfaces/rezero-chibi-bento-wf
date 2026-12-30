@@ -21,13 +21,13 @@
   "links": [],
   "downloads": {
     "xmb10p": {
-      "version": "2",
-      "versionCode": 2,
+      "version": "3",
+      "versionCode": 3,
       "file_name": "downloads/ChibiBento.face",
       "updatelogs": [
         {
-          "version": "2",
-          "content": "参照官方设定重绘帕克形象（立耳+折耳金环、双白眉与青绿眼眸），同步更新表盘底图、选盘缩略图与预览图；焕新便当盒主题高清封面。"
+          "version": "3",
+          "content": "修复表盘安装包内部版本号未写入导致 AstroBox 持续误报「可更新」的问题（已装旧版请先卸载或开启强制安装）。"
         }
       ]
     }
