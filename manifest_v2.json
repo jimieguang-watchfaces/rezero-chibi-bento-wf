@@ -21,13 +21,13 @@
   "links": [],
   "downloads": {
     "xmb10p": {
-      "version": "1",
-      "versionCode": 1,
+      "version": "2",
+      "versionCode": 2,
       "file_name": "downloads/ChibiBento.face",
       "updatelogs": [
         {
-          "version": "1",
-          "content": "首版，适配小米手环 10 Pro。支持动态步数目标进度条与 ≤20% 低电量红显。"
+          "version": "2",
+          "content": "参照官方设定重绘帕克形象（立耳+折耳金环、双白眉与青绿眼眸），同步更新表盘底图、选盘缩略图与预览图；焕新便当盒主题高清封面。"
         }
       ]
     }
